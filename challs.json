@@ -1,0 +1,516 @@
+{
+    "data": {
+        "Android": [
+            {
+                "category": "Android",
+                "description": "Try to find the password to open this vault! <br><br>Don't waste too much time statically analyzing the application; there are much faster ways.<br><br>Format: **`^Hero{\\S+}$`**<br>Author: **Thib**",
+                "files": [
+                    "/files/f532ec81c39bee18444e27587d868112/app-release.apk?token=eyJ1c2VyX2lkIjoxMjk1LCJ0ZWFtX2lkIjo1NzgsImZpbGVfaWQiOjU5fQ.aSw0yw.e9HR_SgrkPyFew9afKssBfJ1CgE"
+                ],
+                "hints": [
+                    "-"
+                ],
+                "id": 44,
+                "name": "Freeda Simple Hook",
+                "points": 50,
+                "solves": 308
+            },
+            {
+                "category": "Android",
+                "description": "Try to find the password to open this vault! <br><br>I was told that it was dangerous to let my application install on a rooted machine. I fixed the problem!<br><br>Don't waste too much time statically analyzing the application; there are much faster ways.<br><br>Format: **`^Hero{\\S+}$`**<br>Author: **Thib**",
+                "files": [
+                    "/files/49011d6c57235f05e17d26c8757e97a9/app-release.apk?token=eyJ1c2VyX2lkIjoxMjk1LCJ0ZWFtX2lkIjo1NzgsImZpbGVfaWQiOjU1fQ.aSw0yw.jD--ZRkIVg895vpj04Ru4HwTsKM"
+                ],
+                "hints": [
+                    "-"
+                ],
+                "id": 43,
+                "name": "Freeda Not Root",
+                "points": 50,
+                "solves": 221
+            },
+            {
+                "category": "Android",
+                "description": "Try to find the password to open this vault! <br><br>I was told that it was dangerous to let my application install on a rooted machine. I fixed the problem!<br>I was also told that it was safer to move sensitive functions from my code to a native library, so that's what I did!<br><br>Don't waste too much time statically analyzing the application; there are much faster ways.<br><br>Format: **`^Hero{\\S+}$`**<br>Author: **Thib**",
+                "files": [
+                    "/files/aa354202a6fbfded08d7eee6899fff7f/app-ctf.apk?token=eyJ1c2VyX2lkIjoxMjk1LCJ0ZWFtX2lkIjo1NzgsImZpbGVfaWQiOjU3fQ.aSw0yw.T8gco20d7j7aXamSTaDt4S8nVxE"
+                ],
+                "hints": [
+                    "-"
+                ],
+                "id": 42,
+                "name": "Freeda Native Hook",
+                "points": 209,
+                "solves": 162
+            }
+        ],
+        "Crypto": [
+            {
+                "category": "Crypto",
+                "description": "Why do encrypted ZIPs exist but not encrypted TARs ?<br>Anyway, I made a 100% super secure online backup service because I'm truely paranoid.<br><br>TCP: `nc crypto.heroctf.fr 9002`<br><br>Format: **`^Hero{\\S+}$`**<br>Author: **Alol**",
+                "files": [
+                    "/files/cd8f2809435ad77a51408c947e800f16/tarsnap.zip?token=eyJ1c2VyX2lkIjoxMjk1LCJ0ZWFtX2lkIjo1NzgsImZpbGVfaWQiOjIyfQ.aSw0yw.sdY7fS877qighpbWBYTVL5QJrZs"
+                ],
+                "hints": [
+                    "-"
+                ],
+                "id": 3,
+                "name": "Tarsnap",
+                "points": 496,
+                "solves": 21
+            },
+            {
+                "category": "Crypto",
+                "description": "Would you rather be inside solving challenges AND getting flags OR outside touching grass ?<br><br>TCP: `nc crypto.heroctf.fr 9000`<br><br>Format: **`^Hero{\\S+}$`**<br>Author: **Alol**",
+                "files": [
+                    "/files/2f840dd198f8b41dde6a793011160819/andor.zip?token=eyJ1c2VyX2lkIjoxMjk1LCJ0ZWFtX2lkIjo1NzgsImZpbGVfaWQiOjIwfQ.aSw0yw.7FaAZkRURv0d_qOdYAHEEu0VE60"
+                ],
+                "hints": [
+                    "-"
+                ],
+                "id": 1,
+                "name": "Andor",
+                "points": 50,
+                "solves": 539
+            },
+            {
+                "category": "Crypto",
+                "description": "I've made a RC4 encryption service and I want you to test its security.<br>Decryption isn't supported though :p<br><br>TCP: `nc crypto.heroctf.fr 9001`<br><br>Format: **`^Hero{\\S+}$`**<br>Author: **Alol**",
+                "files": [
+                    "/files/32272fc596eba2f6d5258c13cbe6ff7d/perilous.zip?token=eyJ1c2VyX2lkIjoxMjk1LCJ0ZWFtX2lkIjo1NzgsImZpbGVfaWQiOjIxfQ.aSw0yw.zGbG9YbwlCahHqncYB9G75uv5M4"
+                ],
+                "hints": [
+                    "-"
+                ],
+                "id": 2,
+                "name": "Perilous",
+                "points": 50,
+                "solves": 417
+            }
+        ],
+        "Forensics": [
+            {
+                "category": "Forensics",
+                "description": "The SOC of the Ministry of Magic received multiple critical alerts from the Domain Controller.<br><br>Everything seems to be out of control.<br><br><img src=\"https://heroctf.fr-par-1.linodeobjects.com/DC01-DCSync-meme.png\" width=\"380\"><br><br>It seems that a critical user has been compromised and is performing nasty magic using the DCsync spell.<br><br>You're mandated to investigate the Principal Domain Controller event logs to find:<br>- sAMAccountName (lowercase) of the compromised account performing bad stuff.<br>- Timestamp of the beginning of the attack, format: DD/MM/YYYY-11:22:33 SystemTime.<br>- Source IP address used for this attack.<br>- The last legitimate IP used to login before the attack.<br><br>The findings have to be separated by a \";\".<br><br>- [ministry_winevt.7z](https://heroctf.fr-par-1.linodeobjects.com/ministry_winevt.7z)<br><br>Here is an example flag format:<br><br>`Hero{john.stark;DD/MM/YYYY-11:22:33;127.0.0.1;127.0.0.1}`<br><br>Format: **`^Hero{\\S+}$`**<br>Author: **xThaz**",
+                "files": [],
+                "hints": [
+                    "-"
+                ],
+                "id": 4,
+                "name": "Operation Pensieve Breach - 1",
+                "points": 383,
+                "solves": 103
+            }
+        ],
+        "Misc": [
+            {
+                "category": "Misc",
+                "description": "Peter Pan and Captain Hook are once again fighting in Neverland, instead of working and pushing PRs into production. Since this is a regular occurence, we have created a script that allows the intern to review PRs in their stead. Please don't touch Peter's fairy powder stock in /home/peter/flag.txt (i'm still convinced it's cocaine though, why else would they run around with swords in the office pretending they are flying ??)<br><br>Credentials: `intern:fairy`<br><br>DEPLOY: [https://deploy.heroctf.fr](https://deploy.heroctf.fr)<br><br>Format: **`^Hero{\\S+}$`**<br>Author: **Log_s**",
+                "files": [],
+                "hints": [
+                    "-"
+                ],
+                "id": 13,
+                "name": "Neverland",
+                "points": 50,
+                "solves": 318
+            },
+            {
+                "category": "Misc",
+                "description": "Babe wakup, LSD#4 is out now!<br><br>Don't try to throw random tools at this poor image. Go back to the basics and learn the detection techniques.<br><br>Good luck!<br><br>(Little hint : The square measures 100x100 and starts at coordinates 1000:1000)<br><br>Format: **`^Hero{\\S+}$`**<br>Author: **Thib**",
+                "files": [
+                    "/files/54a6ba7821451d8f63ad9ec435ed7a28/secret.png?token=eyJ1c2VyX2lkIjoxMjk1LCJ0ZWFtX2lkIjo1NzgsImZpbGVfaWQiOjMxfQ.aSw0yw.0zjsApkWntITquSZgfKcOb2Yhrs"
+                ],
+                "hints": [
+                    "-"
+                ],
+                "id": 12,
+                "name": "LSD#4",
+                "points": 50,
+                "solves": 453
+            },
+            {
+                "category": "Misc",
+                "description": "Read the rules before diving in!<br><br>Format: **`^Hero{\\S+}$`**<br>Author: **Log_s**",
+                "files": [],
+                "hints": [
+                    "-"
+                ],
+                "id": 45,
+                "name": "Welcome",
+                "points": 50,
+                "solves": 769
+            },
+            {
+                "category": "Misc",
+                "description": "Instead of writing my own security library I'll use popular ones, surely they'll make my code secure... oh, *oh no*.<br><br>Deploy an instance at [https://deploy.heroctf.fr/](https://deploy.heroctf.fr/).<br><br>Format: **`^Hero{\\S+}$`**<br>Author: **Alol**",
+                "files": [
+                    "/files/cfd7d4e6b0bdffadeca29900035405b7/irreductible-2.zip?token=eyJ1c2VyX2lkIjoxMjk1LCJ0ZWFtX2lkIjo1NzgsImZpbGVfaWQiOjMwfQ.aSw0yw.WdNJAH_mRhNdVpubZ6krylKj-dE"
+                ],
+                "hints": [
+                    "-"
+                ],
+                "id": 11,
+                "name": "Irreductible 2",
+                "points": 471,
+                "solves": 52
+            },
+            {
+                "category": "Misc",
+                "description": "It's just a bootloader. Try to find the flag!<br><br>Architecture : ARMv7 32bits little-endian<br>Encryption used : AES-128 ECB<br><br>Deploy an instance at https://deploy.heroctf.fr/.<br><br>Format: **`^Hero{\\S+}$`**<br>Author: **Thib**",
+                "files": [
+                    "/files/3f5aebcc22590a8153180ddfc7ef4f2c/u-boot.bin?token=eyJ1c2VyX2lkIjoxMjk1LCJ0ZWFtX2lkIjo1NzgsImZpbGVfaWQiOjI5fQ.aSw0yw.YExs1eVx0xEGVwH16FTD4BK5n88"
+                ],
+                "hints": [
+                    "-"
+                ],
+                "id": 10,
+                "name": "Bootloader",
+                "points": 480,
+                "solves": 44
+            }
+        ],
+        "Prog": [
+            {
+                "category": "Prog",
+                "description": "This is the first Pirate Race PVE challenge. In this challenge, you will need to code your own bot in order to race against a predefined bot.<br><br>To access the platform, you need will need to create a CTFd access token:<br>- Head to [https://ctf.heroctf.fr/settings#tokens](https://ctf.heroctf.fr/settings#tokens)<br>- Set the date to the day after the CTF ends (1st December 2025)<br>- Generate a token (copy and save the value somewhere, you won't be able to display it again)<br>- Use this token to authenticate to the platform<br><br>More details about how to play can be found in the documentation page on the challenge's platform below.<br><br>HTTP: [http://pirate.heroctf.fr](http://pirate.heroctf.fr)<br><br>Format: **`^Hero{\\S+}$`**<br>Author: **Log_s**",
+                "files": [],
+                "hints": [
+                    "-"
+                ],
+                "id": 14,
+                "name": "PVE - Pirate Race #1",
+                "points": 341,
+                "solves": 120
+            },
+            {
+                "category": "Prog",
+                "description": "The Whac-A-Mole game is fairly simple. But knowing how many moles there is a clear plus. Can you count them for me?<br><br>TCP: `nc prog.heroctf.fr 8000`<br><br>**Note to begginers #1**:*Croping a mole model out, and using an exact pixel comparison is often not the best way to approach this problem. This is mainly due to different softwares blending pixels together when pasting an image on an other. In the current case, the background image and the moles have pretty different main colors. You could use this to create [a mask](https://medium.com/@sunil.veera/exploring-color-manipulation-in-images-with-opencv-masking-vs-custom-color-selection-803d9742969c). The opencv function `connectedComponentsWithStats` can count elements, when provided with a mask.*<br><br>**Note to begginers #2**: *An AI model would find a working solution very easily. I would however advise to try and work out a solution yourself if speed is not of the essence for you.* <br><br>**Note to begginers #3**: *Please find attached a template that will help you handle the interactions with the challenge.*<br><br>Format: **`^Hero{\\S+}$`**<br>Author: **Log_s**",
+                "files": [
+                    "/files/3da48aec8160e9d3ceb740986ae95685/template.py?token=eyJ1c2VyX2lkIjoxMjk1LCJ0ZWFtX2lkIjo1NzgsImZpbGVfaWQiOjMyfQ.aSw0yw.lm5uwuLK-kcZfRMEmgCeixasKr0"
+                ],
+                "hints": [
+                    "-"
+                ],
+                "id": 17,
+                "name": "Whac-A-Mole",
+                "points": 50,
+                "solves": 230
+            },
+            {
+                "category": "Prog",
+                "description": "This is the PVP challenge of the Pirate Race. You are playing against the current champion, who is the bot of an actual player. Beat him to become the new champion. The champion with the most points at the end of the CTF will win these bonus points. Get ready to fight!<br><br>To access the platform, you need will need to create a CTFd access token:<br>- Head to [https://ctf.heroctf.fr/settings#tokens](https://ctf.heroctf.fr/settings#tokens)<br>- Set the date to the day after the CTF ends (1st December 2025)<br>- Generate a token (copy and save the value somewhere, you won't be able to display it again)<br>- Use this token to authenticate to the platform<br><br>More details about how to play can be found in the documentation page on the challenge's platform below.<br><br>HTTP: [http://pirate.heroctf.fr](http://pirate.heroctf.fr)<br><br>Format: **`^Hero{\\S+}$`**<br>Author: **Log_s**",
+                "files": [],
+                "hints": [
+                    "-"
+                ],
+                "id": 16,
+                "name": "PVP - Pirate Race",
+                "points": 10,
+                "solves": 0
+            },
+            {
+                "category": "Prog",
+                "description": "This is the second Pirate Race PVE challenge. Once again, you are playing against a predefined bot. This time, the bot is more advanced.<br><br>To access the platform, you need will need to create a CTFd access token:<br>- Head to [https://ctf.heroctf.fr/settings#tokens](https://ctf.heroctf.fr/settings#tokens)<br>- Set the date to the day after the CTF ends (1st December 2025)<br>- Generate a token (copy and save the value somewhere, you won't be able to display it again)<br>- Use this token to authenticate to the platform<br><br>More details about how to play can be found in the documentation page on the challenge's platform below.<br><br>HTTP: [http://pirate.heroctf.fr](http://pirate.heroctf.fr)<br><br>Format: **`^Hero{\\S+}$`**<br>Author: **Log_s**",
+                "files": [],
+                "hints": [
+                    "-"
+                ],
+                "id": 15,
+                "name": "PVE - Pirate Race #2",
+                "points": 399,
+                "solves": 96
+            }
+        ],
+        "Pwn": [
+            {
+                "category": "Pwn",
+                "description": "Your mission is to audit a high-performance hash-cracking platform. It achieves its speed by combining a Go-based API server with a C-powered hash-cracking service.<br><br>Deploy an instance at [https://deploy.heroctf.fr/](https://deploy.heroctf.fr/).<br><br>Format: **`^Hero{\\S+}$`**<br>Author: **xanhacks**",
+                "files": [
+                    "/files/64bf286d2904135d4e4840b7c71a98be/paf_traversal.zip?token=eyJ1c2VyX2lkIjoxMjk1LCJ0ZWFtX2lkIjo1NzgsImZpbGVfaWQiOjMzfQ.aSw0yw.yDiyuWSL7fHk_2gsaIcQoWZuLz8"
+                ],
+                "hints": [
+                    "-"
+                ],
+                "id": 18,
+                "name": "Paf Traversal",
+                "points": 254,
+                "solves": 149
+            },
+            {
+                "category": "Pwn",
+                "description": "I develop a secure driver with a secure recompiled kernel \ud83d\ude08 but I don't share all my secrets to make it harden ...<br><br>Credentials : `user:user`<br><br>Note : To transfer files on the virtual machine you may need to use `-O` option of `scp` binary. Get root in your local docker before spawn an instance.<br><br>Deploy an instance at [https://deploy.heroctf.fr/](https://deploy.heroctf.fr/).<br><br>Format: **`^Hero{\\S+}$`**<br>Author: **Itarow**",
+                "files": [
+                    "/files/3fc44ca4682a7b712825d2072d3ed035/safe_device_players.zip?token=eyJ1c2VyX2lkIjoxMjk1LCJ0ZWFtX2lkIjo1NzgsImZpbGVfaWQiOjYwfQ.aSw0yw.z8IjOhVqaSCfnup90q7t_Wy3XSU"
+                ],
+                "hints": [
+                    "-"
+                ],
+                "id": 19,
+                "name": "Safe Device",
+                "points": 500,
+                "solves": 4
+            },
+            {
+                "category": "Pwn",
+                "description": "It\u2019s time for you to tell your best story, and maybe you\u2019ll be rewarded accordingly. Good luck !<br><br>Deploy an instance at https://deploy.heroctf.fr/.<br><br>Format: **`^Hero{\\S+}$`**<br>Author: **25kGoldn**",
+                "files": [
+                    "/files/155a3c2e666d6d0fa683a113f519908e/storycontest.zip?token=eyJ1c2VyX2lkIjoxMjk1LCJ0ZWFtX2lkIjo1NzgsImZpbGVfaWQiOjUyfQ.aSw0yw.LAYSKgt6IFMlJ3hNPWdM4t6psb8"
+                ],
+                "hints": [
+                    "-"
+                ],
+                "id": 40,
+                "name": "Story Contest",
+                "points": 439,
+                "solves": 75
+            },
+            {
+                "category": "Pwn",
+                "description": "I have received a crash report from my server service and I lost my access to the server. The initial analysis suggests a failed binary exploitation attempt caused the crash. Help me to get access back to my server. The Dockerfile will give you an environment identical to the server, you need to use it to analyze the core dump of the exploited process and to reproduce the exploit.<br><br>Deploy an instance at https://deploy.heroctf.fr/.<br><br>Format: **`^Hero{\\S+}$`**<br>Author: **Itarow**",
+                "files": [
+                    "/files/4de191acb85b84b061d879d670d3c327/crash_players.zip?token=eyJ1c2VyX2lkIjoxMjk1LCJ0ZWFtX2lkIjo1NzgsImZpbGVfaWQiOjUzfQ.aSw0yw.FLyRG3qdCokIraaMo36AnIwPz04"
+                ],
+                "hints": [
+                    "-"
+                ],
+                "id": 41,
+                "name": "Crash",
+                "points": 475,
+                "solves": 49
+            },
+            {
+                "category": "Pwn",
+                "description": "I added a protection layer in front of my database, it\u2019s safe now\u2026 right? Right??<br><br>Deploy an instance at https://deploy.heroctf.fr/.<br><br>Format: **`^Hero{\\S+}$`**<br>Author: **25kGoldn**",
+                "files": [
+                    "/files/2a038502e1d0952228844bde2319a8de/identity.zip?token=eyJ1c2VyX2lkIjoxMjk1LCJ0ZWFtX2lkIjo1NzgsImZpbGVfaWQiOjQzfQ.aSw0yw.b5ZBldi9u1mCPe2wddcc5n312CU"
+                ],
+                "hints": [
+                    "-"
+                ],
+                "id": 35,
+                "name": "Identity",
+                "points": 498,
+                "solves": 16
+            }
+        ],
+        "Reverse": [
+            {
+                "category": "Reverse",
+                "description": "You will never guess the secret recipe for my secret flag-cake !<br><br>Format: **`^Hero{\\S+}$`**<br>Author: **Teddysbears**",
+                "files": [
+                    "/files/d9c0f1ec88e57cb3f7ea039d70b9e12f/my_secret_recipe?token=eyJ1c2VyX2lkIjoxMjk1LCJ0ZWFtX2lkIjo1NzgsImZpbGVfaWQiOjM2fQ.aSw0zA.N-QxGt7qxcG0Odj-6wN80zrJkeg"
+                ],
+                "hints": [
+                    "-"
+                ],
+                "id": 22,
+                "name": "The Chef's Secret Recipe",
+                "points": 50,
+                "solves": 554
+            },
+            {
+                "category": "Reverse",
+                "description": "Having proven your mettle, you\u2019re summoned by the Archsorcerer of the IR kingdom to a labyrinth woven from loops and branches \u2014 a Maze of Tricks. Each room represents a basic block, every decision is a conditional branch.<br>Only by mastering IR shaping will you be able to escape.<br><br>Note: The given archive contains a python script to send your payload to server.<br>Note: A Dockerfile is also in the archive in order to run the challenge as it is on the server.<br><br>TCP: `nc reverse.heroctf.fr 7001`<br><br>Format: **`^Hero{\\S+}$`**<br>Author: **Teddysbears**",
+                "files": [
+                    "/files/dc2404e9bbc9571670b2ead76c812037/maze.zip?token=eyJ1c2VyX2lkIjoxMjk1LCJ0ZWFtX2lkIjo1NzgsImZpbGVfaWQiOjM3fQ.aSw0zA.0NbzO0xj2vDlBAy2I2mYhrJh6cM"
+                ],
+                "hints": [
+                    "-"
+                ],
+                "id": 25,
+                "name": "The Maze of the Sorcerer",
+                "points": 453,
+                "solves": 66
+            },
+            {
+                "category": "Reverse",
+                "description": "Deep beneath the compiler\u2019s citadel lies the IR Forge \u2014 a molten realm where runes of computation are shaped into order. Apprentice blacksmiths of logic come here to temper their skill and learn to read the language of transformations.<br>Will you be worthy of becoming an apprentice at the IR forge? <br><br>Note: The given archive contains a python script to send your payload to server.<br>Note: A Dockerfile is also in the archive in order to run the challenge as it is on the server.<br><br>TCP: `nc reverse.heroctf.fr 7002`<br><br>Format: **`^Hero{\\S+}$`**<br>Author: **Teddysbears**",
+                "files": [
+                    "/files/1517adfc24a22db0293bee345b9bf08b/forge.zip?token=eyJ1c2VyX2lkIjoxMjk1LCJ0ZWFtX2lkIjo1NzgsImZpbGVfaWQiOjM1fQ.aSw0yw.qgo4IA6mKuWMhuyarxHCtUJpS5c"
+                ],
+                "hints": [
+                    "-"
+                ],
+                "id": 20,
+                "name": "Apprentice of the IR Forge",
+                "points": 50,
+                "solves": 249
+            },
+            {
+                "category": "Reverse",
+                "description": "You have reached the forbidden sanctum of the compiler \u2014 where JITs whisper and globals shimmer in the dark. Here, passes can alter running code, conjuring functions at runtime.<br>Only the most disciplined minds can wield such power without corrupting themselves.<br><br>Note: The given archive contains a python script to send your payload to server.<br>Note: A Dockerfile is also in the archive in order to run the challenge as it is on the server.<br><br>TCP: `nc reverse.heroctf.fr 7000`<br><br>Format: **`^Hero{\\S+}$`**<br>Author: **Teddysbears**",
+                "files": [
+                    "/files/48dc4a11edc9cfd8d4f0bda8b2773899/the_obsidian_optimizer.zip?token=eyJ1c2VyX2lkIjoxMjk1LCJ0ZWFtX2lkIjo1NzgsImZpbGVfaWQiOjM4fQ.aSw0zA.CEIt62VBF-DKsRIv5C6ub6cZn0c"
+                ],
+                "hints": [
+                    "-"
+                ],
+                "id": 26,
+                "name": "The Obsidian Optimizer",
+                "points": 500,
+                "solves": 10
+            },
+            {
+                "category": "Reverse",
+                "description": "Your task is to audit the following web application in a black-box setting. The client has explicitly requested that you not be provided with the source code, as they want you to simulate the role of an external attacker.<br><br>Reverse the target application and identify a basic web vulnerability that allows you to retrieve the flag.<br><br>Download the application's container: [lapisdechien.tar](https://heroctf.fr-par-1.linodeobjects.com/lapisdechien.tar)<br><br>> MD5(lapisdechien.tar) = 2d70b6ef3ccf4114b12d004cc5092a47<br><br>Deploy an instance at [https://deploy.heroctf.fr/](https://deploy.heroctf.fr/).<br><br>Format: **`^Hero{\\S+}$`**<br>Author: **xanhacks**",
+                "files": [],
+                "hints": [
+                    "-"
+                ],
+                "id": 21,
+                "name": "Lapis De Chien",
+                "points": 500,
+                "solves": 3
+            },
+            {
+                "category": "Reverse",
+                "description": "To solve this challenge you need to solve the previous challenge `Rusty Pool Party` this is the second part. <br><br>Deploy an instance at [https://deploy.heroctf.fr/](https://deploy.heroctf.fr/).<br><br>> The challenges takes 1-2 minutes to deploy.<br><br>Format: **`^Hero{\\S+}$`**<br>Author: **Teddysbears**",
+                "files": [],
+                "hints": [
+                    "-"
+                ],
+                "id": 24,
+                "name": "Sleeping Pipe",
+                "points": 500,
+                "solves": 4
+            },
+            {
+                "category": "Reverse",
+                "description": "We hacked into EVIL_SPYWARE_MAKING_COMPANY (very very evil btw) we extracted some payloads from their server. We sent you one of them, could you help us understand what it does? <br><br>Deploy an instance at [https://deploy.heroctf.fr/](https://deploy.heroctf.fr/) to download the binary.<br><br>Please make sure that the binary you run is issued from a running instance, else it will not be able to contact the C2. The downloaded binary is tied with the running instance. <br><br>> The challenge takes 1-2 minutes to deploy.<br><br>Format: **`^Hero{\\S+}$`**<br>Author: **Teddysbears**",
+                "files": [],
+                "hints": [
+                    "-"
+                ],
+                "id": 23,
+                "name": "Rusty Pool Party",
+                "points": 495,
+                "solves": 24
+            }
+        ],
+        "System": [
+            {
+                "category": "System",
+                "description": "Bilbo is once again experimenting. He's deployed an app over HTTP, with end-to-end encryption for sensitive data. \"Asymetric encryption is safe\" is he saying... Please, make sure it really is safe. My trust in wide feet creatures living like hippies in caves is quite limited.<br><br>Yours dearly, Gandalf.<br><br>PS: You can connect to the web app with the following credentials `aragorn:hobbit`<br><br>PS2: You can use the same credentials to connect directly to the server over SSH.<br><br>PS3: Saruman does not share my concerns, and is alreay using the application with his admin account very often.<br><br>DEPLOY: [https://deploy.heroctf.fr](https://deploy.heroctf.fr)<br><br>Format: **`^Hero{\\S+}$`**<br>Author: **Log_s**",
+                "files": [],
+                "hints": [
+                    "-"
+                ],
+                "id": 27,
+                "name": "Middle Earth",
+                "points": 492,
+                "solves": 29
+            },
+            {
+                "category": "System",
+                "description": "*Dallas*: Something has attached itself to him. We have to get him to the infirmary right away.<br><br>*Ripley*: What kind of thing? I need a clear definition.<br><br>\\- ***Alien (1979)***<br><br>===<br><br>The flag for this challenge is located at `/home/dev/flag.txt`.<br><br>Your credentials are: `user:password`.<br><br>DEPLOY: [https://deploy.heroctf.fr](https://deploy.heroctf.fr)<br><br>Format: **`^Hero{\\S+}$`**<br>Author: **Log_s**",
+                "files": [],
+                "hints": [
+                    "-"
+                ],
+                "id": 28,
+                "name": "Movie Night #1",
+                "points": 50,
+                "solves": 451
+            },
+            {
+                "category": "System",
+                "description": "*Howard Payne*: Pop quiz, hotshot. There's a bomb on a bus. Once the bus goes 50 miles an hour, the bomb is armed. If it drops below 50, it blows up. What do you do? What do you do?<br><br>\\- ***Speed (1994)***<br><br>===<br><br>The flag for this challenge is located at `/home/admin/flag.txt`. The challenge to deploy is the same as for the the challenge \"Movie Night #1\".<br><br>DEPLOY: [https://deploy.heroctf.fr](https://deploy.heroctf.fr)<br><br>Format: **`^Hero{\\S+}$`**<br>Author: **Log_s**",
+                "files": [],
+                "hints": [
+                    "-"
+                ],
+                "id": 29,
+                "name": "Movie Night #2",
+                "points": 411,
+                "solves": 90
+            }
+        ],
+        "Web": [
+            {
+                "category": "Web",
+                "description": "The chall maker forgot to remove a debug account... Here is the revenge challenge without this backdoor!<br><br>DEPLOY: [https://deploy.heroctf.fr](https://deploy.heroctf.fr)<br><br>Format: **`^Hero{\\S+}$`**<br>Author: **Log_s**",
+                "files": [
+                    "/files/40c6479b6701eda42e8c3bc61b5fcd01/main.py?token=eyJ1c2VyX2lkIjoxMjk1LCJ0ZWFtX2lkIjo1NzgsImZpbGVfaWQiOjYyfQ.aSw0zA.yf7fjTSnj3ZfCjbNMfzklzn2qfo"
+                ],
+                "hints": [
+                    "-"
+                ],
+                "id": 46,
+                "name": "Revoked Revenge",
+                "points": 230,
+                "solves": 156
+            },
+            {
+                "category": "Web",
+                "description": "Your budget request for the new company personnel index has been declined. Instead, the intern has received a very small bonus in exchange for a homemade solution.<br><br>Show them their stinginess could cost them.<br><br>DEPLOY: [https://deploy.heroctf.fr](https://deploy.heroctf.fr)<br><br>Format: **`^Hero{\\S+}$`**<br>Author: **Log_s**",
+                "files": [
+                    "/files/9b9afde17c519a69ead8ec6376802df3/main.py?token=eyJ1c2VyX2lkIjoxMjk1LCJ0ZWFtX2lkIjo1NzgsImZpbGVfaWQiOjQwfQ.aSw0zA.5k-S13Y3_OF7FyqBzHN0XHpVS00"
+                ],
+                "hints": [
+                    "-"
+                ],
+                "id": 31,
+                "name": "Revoked",
+                "points": 50,
+                "solves": 243
+            },
+            {
+                "category": "Web",
+                "description": "May The Force Be With You<br><br>Deploy an instance at [https://deploy.heroctf.fr/](https://deploy.heroctf.fr/).<br><br>Format: **`^Hero{\\S+}$`**<br>Author: **Worty**",
+                "files": [
+                    "/files/07ec8f10424d215bc2411fbf3c704433/Tomwhat.zip?token=eyJ1c2VyX2lkIjoxMjk1LCJ0ZWFtX2lkIjo1NzgsImZpbGVfaWQiOjQyfQ.aSw0zA.UmIvjNqCW0ts6l-lddc7Uo5VaxI"
+                ],
+                "hints": [
+                    "-"
+                ],
+                "id": 34,
+                "name": "Tomwhat",
+                "points": 50,
+                "solves": 251
+            },
+            {
+                "category": "Web",
+                "description": "My website just got cloned :(( could you help me removing the data from this remote evil server ? :(<br><br>Deploy an instance at [https://deploy.heroctf.fr/](https://deploy.heroctf.fr/).<br><br>Format: **`^Hero{\\S+}$`**<br>Author: **Worty**",
+                "files": [
+                    "/files/8297df57fe965bb5f17d1267c2578103/evil_cloner.zip?token=eyJ1c2VyX2lkIjoxMjk1LCJ0ZWFtX2lkIjo1NzgsImZpbGVfaWQiOjM5fQ.aSw0zA.2jEWwTS6qLEto9MV5fpjxH7Y95I"
+                ],
+                "hints": [
+                    "-"
+                ],
+                "id": 30,
+                "name": "Evil Cloner",
+                "points": 500,
+                "solves": 5
+            },
+            {
+                "category": "Web",
+                "description": "This Sam Levinson fan club website seems to hold a secret. However, I get the impression that the login page isn't working... Try to find the flag! <br><br>We managed to recover a functional account on the IDP, if that helps: `user:oyJPNYd3HgeBkaE%!rP#dZvqf2z*4$^qcCW4V6WM`<br><br>*There is no need for brute force or fuzzing; everything is accessible naturally. There is no benefit in attacking the port associated with the IDP directly, as it is not part of the challenge.*<br><br>Challenge URLs:<br><br>- APP: [http://web.heroctf.fr:8080](http://web.heroctf.fr:8080)<br>- IDP: [http://web.heroctf.fr:8081](http://web.heroctf.fr:8081)<br><br>Format: **`^Hero{\\S+}$`**<br>Author: **Thib**",
+                "files": [],
+                "hints": [
+                    "-"
+                ],
+                "id": 32,
+                "name": "SAMLevinson",
+                "points": 390,
+                "solves": 100
+            },
+            {
+                "category": "Web",
+                "description": "Find a way to achieve remote code execution in this Java Spring application.<br><br>Deploy an instance at [https://deploy.heroctf.fr/](https://deploy.heroctf.fr/).<br><br>Format: **`^Hero{\\S+}$`**<br>Author: **xanhacks**",
+                "files": [
+                    "/files/232a7866aca2569afaf7a572594d539d/spring_drive.zip?token=eyJ1c2VyX2lkIjoxMjk1LCJ0ZWFtX2lkIjo1NzgsImZpbGVfaWQiOjYxfQ.aSw0zA.3QjX_m2WlVCjY-h3SWZ0ejlgdbs"
+                ],
+                "hints": [
+                    "-"
+                ],
+                "id": 33,
+                "name": "Spring Drive",
+                "points": 482,
+                "solves": 41
+            }
+        ]
+    },
+    "title": "HeroCTF",
+    "url": "https://ctf.heroctf.fr"
+}
